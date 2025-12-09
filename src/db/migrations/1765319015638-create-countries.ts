@@ -3,7 +3,7 @@ import { MigrationInterface, QueryRunner, Table } from "typeorm";
 export class CreateCountries1765319015638 implements MigrationInterface {
     public async up(queryRunner: QueryRunner): Promise<void> {
         const table = new Table({
-            name: 'country',
+            name: 'countries',
             columns: [
                 {
                     name:'id',
